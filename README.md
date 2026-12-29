@@ -166,4 +166,4 @@ Python 3 with numpy and Pillow.
 
 ## Licence
 
-The notes and pictures are CC BY 4.0, the scripts MIT; see [LICENSE](LICENSE).
+The notes (this file) and the pictures (`weave/*.png`) are CC BY 4.0: [LICENSE](LICENSE). The scripts (`weave/*.py`) are MIT: [LICENSE-MIT](LICENSE-MIT).
